@@ -1,0 +1,5 @@
+﻿  WinRar AimOptimizer.cpp
+E:\Winrar Project\AimOptimizer WInRar NoGUI\WinRar AimOptimizer\WinRar AimOptimizer\AimOptimizer.h(120,20): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'WinRar%20AimOptimizer.cpp')
+  
+  WinRar AimOptimizer.vcxproj -> E:\Winrar Project\AimOptimizer WInRar NoGUI\WinRar AimOptimizer\x64\Debug\WinRar AimOptimizer.exe
